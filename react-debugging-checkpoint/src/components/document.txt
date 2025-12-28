@@ -1,0 +1,7 @@
+Item	Description
+Component	Product
+Prop Used	name
+Common Error	Prop name mismatch (e.g. username instead of name)
+Effect	The child component receives undefined, shows empty output
+Fix	Ensure prop names in parent and child match exactly
+Testing URL	http://localhost:3000/
